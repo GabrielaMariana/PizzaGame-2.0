@@ -1,0 +1,87 @@
+C:\Users\Asus\Desktop\ControlsBasics-WPF\AnyCPU.Debug\KinectInteraction180_32.dll
+C:\Users\Asus\Desktop\ControlsBasics-WPF\AnyCPU.Debug\KinectInteraction180_64.dll
+C:\Users\Asus\Desktop\ControlsBasics-WPF\AnyCPU.Debug\ControlsBasics-WPF.exe.config
+C:\Users\Asus\Desktop\ControlsBasics-WPF\AnyCPU.Debug\ControlsBasics-WPF.exe
+C:\Users\Asus\Desktop\ControlsBasics-WPF\AnyCPU.Debug\ControlsBasics-WPF.pdb
+C:\Users\Asus\Desktop\ControlsBasics-WPF\AnyCPU.Debug\Microsoft.Kinect.dll
+C:\Users\Asus\Desktop\ControlsBasics-WPF\AnyCPU.Debug\Microsoft.Kinect.Toolkit.Controls.dll
+C:\Users\Asus\Desktop\ControlsBasics-WPF\AnyCPU.Debug\Microsoft.Kinect.Toolkit.dll
+C:\Users\Asus\Desktop\ControlsBasics-WPF\AnyCPU.Debug\Microsoft.Kinect.Toolkit.Interaction.dll
+C:\Users\Asus\Desktop\ControlsBasics-WPF\AnyCPU.Debug\Microsoft.Kinect.Toolkit.Controls.pdb
+C:\Users\Asus\Desktop\ControlsBasics-WPF\AnyCPU.Debug\Microsoft.Kinect.Toolkit.pdb
+C:\Users\Asus\Desktop\ControlsBasics-WPF\AnyCPU.Debug\Microsoft.Kinect.xml
+C:\Users\Asus\Desktop\ControlsBasics-WPF\obj\Debug\ControlsBasics-WPF.csproj.AssemblyReference.cache
+C:\Users\Asus\Desktop\ControlsBasics-WPF\obj\Debug\Common\StandardStyles.baml
+C:\Users\Asus\Desktop\ControlsBasics-WPF\obj\Debug\SelectionDisplay.baml
+C:\Users\Asus\Desktop\ControlsBasics-WPF\obj\Debug\App.baml
+C:\Users\Asus\Desktop\ControlsBasics-WPF\obj\Debug\MainWindow.g.cs
+C:\Users\Asus\Desktop\ControlsBasics-WPF\obj\Debug\SelectionDisplay.g.cs
+C:\Users\Asus\Desktop\ControlsBasics-WPF\obj\Debug\App.g.cs
+C:\Users\Asus\Desktop\ControlsBasics-WPF\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\Asus\Desktop\ControlsBasics-WPF\obj\Debug\ControlsBasics-WPF_MarkupCompile.cache
+C:\Users\Asus\Desktop\ControlsBasics-WPF\obj\Debug\ControlsBasics-WPF_MarkupCompile.lref
+C:\Users\Asus\Desktop\ControlsBasics-WPF\obj\Debug\MainWindow.baml
+C:\Users\Asus\Desktop\ControlsBasics-WPF\obj\Debug\ControlsBasics-WPF.g.resources
+C:\Users\Asus\Desktop\ControlsBasics-WPF\obj\Debug\Microsoft.Samples.Kinect.ControlsBasics.Properties.Resources.resources
+C:\Users\Asus\Desktop\ControlsBasics-WPF\obj\Debug\ControlsBasics-WPF.csproj.GenerateResource.cache
+C:\Users\Asus\Desktop\ControlsBasics-WPF\obj\Debug\ControlsBasics-WPF.csproj.CoreCompileInputs.cache
+C:\Users\Asus\Desktop\ControlsBasics-WPF\obj\Debug\Controls.AB96A077.Up2Date
+C:\Users\Asus\Desktop\ControlsBasics-WPF\obj\Debug\ControlsBasics-WPF.exe
+C:\Users\Asus\Desktop\ControlsBasics-WPF\obj\Debug\ControlsBasics-WPF.pdb
+C:\Users\Asus\Desktop\PizzaGame\AnyCPU.Debug\KinectInteraction180_32.dll
+C:\Users\Asus\Desktop\PizzaGame\AnyCPU.Debug\KinectInteraction180_64.dll
+C:\Users\Asus\Desktop\PizzaGame\AnyCPU.Debug\ControlsBasics-WPF.exe.config
+C:\Users\Asus\Desktop\PizzaGame\AnyCPU.Debug\ControlsBasics-WPF.exe
+C:\Users\Asus\Desktop\PizzaGame\AnyCPU.Debug\ControlsBasics-WPF.pdb
+C:\Users\Asus\Desktop\PizzaGame\AnyCPU.Debug\Microsoft.Kinect.dll
+C:\Users\Asus\Desktop\PizzaGame\AnyCPU.Debug\Microsoft.Kinect.Toolkit.Controls.dll
+C:\Users\Asus\Desktop\PizzaGame\AnyCPU.Debug\Microsoft.Kinect.Toolkit.dll
+C:\Users\Asus\Desktop\PizzaGame\AnyCPU.Debug\Microsoft.Kinect.Toolkit.Interaction.dll
+C:\Users\Asus\Desktop\PizzaGame\AnyCPU.Debug\Microsoft.Kinect.Toolkit.Controls.pdb
+C:\Users\Asus\Desktop\PizzaGame\AnyCPU.Debug\Microsoft.Kinect.Toolkit.pdb
+C:\Users\Asus\Desktop\PizzaGame\AnyCPU.Debug\Microsoft.Kinect.xml
+C:\Users\Asus\Desktop\PizzaGame\obj\Debug\ControlsBasics-WPF.csproj.AssemblyReference.cache
+C:\Users\Asus\Desktop\PizzaGame\obj\Debug\Common\StandardStyles.baml
+C:\Users\Asus\Desktop\PizzaGame\obj\Debug\SelectionDisplay.baml
+C:\Users\Asus\Desktop\PizzaGame\obj\Debug\App.baml
+C:\Users\Asus\Desktop\PizzaGame\obj\Debug\MainWindow.g.cs
+C:\Users\Asus\Desktop\PizzaGame\obj\Debug\SelectionDisplay.g.cs
+C:\Users\Asus\Desktop\PizzaGame\obj\Debug\App.g.cs
+C:\Users\Asus\Desktop\PizzaGame\obj\Debug\ControlsBasics-WPF_MarkupCompile.cache
+C:\Users\Asus\Desktop\PizzaGame\obj\Debug\MainWindow.baml
+C:\Users\Asus\Desktop\PizzaGame\obj\Debug\ControlsBasics-WPF.g.resources
+C:\Users\Asus\Desktop\PizzaGame\obj\Debug\Microsoft.Samples.Kinect.ControlsBasics.Properties.Resources.resources
+C:\Users\Asus\Desktop\PizzaGame\obj\Debug\ControlsBasics-WPF.csproj.GenerateResource.cache
+C:\Users\Asus\Desktop\PizzaGame\obj\Debug\ControlsBasics-WPF.csproj.CoreCompileInputs.cache
+C:\Users\Asus\Desktop\PizzaGame\obj\Debug\Controls.AB96A077.Up2Date
+C:\Users\Asus\Desktop\PizzaGame\obj\Debug\ControlsBasics-WPF.exe
+C:\Users\Asus\Desktop\PizzaGame\obj\Debug\ControlsBasics-WPF.pdb
+C:\Users\Asus\Desktop\PizzaGame 2.0\AnyCPU.Debug\KinectInteraction180_32.dll
+C:\Users\Asus\Desktop\PizzaGame 2.0\AnyCPU.Debug\KinectInteraction180_64.dll
+C:\Users\Asus\Desktop\PizzaGame 2.0\AnyCPU.Debug\ControlsBasics-WPF.exe.config
+C:\Users\Asus\Desktop\PizzaGame 2.0\AnyCPU.Debug\ControlsBasics-WPF.exe
+C:\Users\Asus\Desktop\PizzaGame 2.0\AnyCPU.Debug\ControlsBasics-WPF.pdb
+C:\Users\Asus\Desktop\PizzaGame 2.0\AnyCPU.Debug\Microsoft.Kinect.dll
+C:\Users\Asus\Desktop\PizzaGame 2.0\AnyCPU.Debug\Microsoft.Kinect.Toolkit.Controls.dll
+C:\Users\Asus\Desktop\PizzaGame 2.0\AnyCPU.Debug\Microsoft.Kinect.Toolkit.dll
+C:\Users\Asus\Desktop\PizzaGame 2.0\AnyCPU.Debug\Microsoft.Kinect.Toolkit.Interaction.dll
+C:\Users\Asus\Desktop\PizzaGame 2.0\AnyCPU.Debug\Microsoft.Kinect.Toolkit.Controls.pdb
+C:\Users\Asus\Desktop\PizzaGame 2.0\AnyCPU.Debug\Microsoft.Kinect.Toolkit.pdb
+C:\Users\Asus\Desktop\PizzaGame 2.0\AnyCPU.Debug\Microsoft.Kinect.xml
+C:\Users\Asus\Desktop\PizzaGame 2.0\obj\Debug\ControlsBasics-WPF.csproj.AssemblyReference.cache
+C:\Users\Asus\Desktop\PizzaGame 2.0\obj\Debug\Common\StandardStyles.baml
+C:\Users\Asus\Desktop\PizzaGame 2.0\obj\Debug\MainWindow.baml
+C:\Users\Asus\Desktop\PizzaGame 2.0\obj\Debug\SelectionDisplay.baml
+C:\Users\Asus\Desktop\PizzaGame 2.0\obj\Debug\App.baml
+C:\Users\Asus\Desktop\PizzaGame 2.0\obj\Debug\MainWindow.g.cs
+C:\Users\Asus\Desktop\PizzaGame 2.0\obj\Debug\SelectionDisplay.g.cs
+C:\Users\Asus\Desktop\PizzaGame 2.0\obj\Debug\App.g.cs
+C:\Users\Asus\Desktop\PizzaGame 2.0\obj\Debug\ControlsBasics-WPF_MarkupCompile.cache
+C:\Users\Asus\Desktop\PizzaGame 2.0\obj\Debug\ControlsBasics-WPF.g.resources
+C:\Users\Asus\Desktop\PizzaGame 2.0\obj\Debug\Microsoft.Samples.Kinect.ControlsBasics.Properties.Resources.resources
+C:\Users\Asus\Desktop\PizzaGame 2.0\obj\Debug\ControlsBasics-WPF.csproj.GenerateResource.cache
+C:\Users\Asus\Desktop\PizzaGame 2.0\obj\Debug\ControlsBasics-WPF.csproj.CoreCompileInputs.cache
+C:\Users\Asus\Desktop\PizzaGame 2.0\obj\Debug\Controls.AB96A077.Up2Date
+C:\Users\Asus\Desktop\PizzaGame 2.0\obj\Debug\ControlsBasics-WPF.exe
+C:\Users\Asus\Desktop\PizzaGame 2.0\obj\Debug\ControlsBasics-WPF.pdb
+C:\Users\Asus\Desktop\PizzaGame 2.0\obj\Debug\ControlsBasics-WPF.exe.config

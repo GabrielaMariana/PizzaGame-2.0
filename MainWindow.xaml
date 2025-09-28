@@ -1,0 +1,186 @@
+﻿<Window x:Class="Microsoft.Samples.Kinect.ControlsBasics.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:k="http://schemas.microsoft.com/kinect/2013"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        Name="ControlsBasicsWindow"
+        Title="Pizza Kinect"
+        Closing="WindowClosing"
+        mc:Ignorable="d"
+        d:DesignWidth="1200"
+        d:DesignHeight="700"
+        MinWidth="800"
+        MinHeight="600"
+        
+        Background="Transparent" 
+        
+        FontFamily="Segoe UI">
+
+    <Window.Resources>
+        <Style x:Key="MenuKinectButtonStyle" TargetType="{x:Type k:KinectTileButton}">
+            <Setter Property="Background" Value="Purple"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="FontSize" Value="42"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Width" Value="400"/>
+            <Setter Property="Height" Value="120"/>
+            <Setter Property="Margin" Value="0,25"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="{x:Type k:KinectTileButton}">
+                        <Border Background="{TemplateBinding Background}" CornerRadius="60">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <Style x:Key="PlayKinectButtonStyle" TargetType="{x:Type k:KinectTileButton}" BasedOn="{StaticResource MenuKinectButtonStyle}">
+            <Setter Property="Background" Value="Purple"/>
+        </Style>
+
+        <SolidColorBrush x:Key="MediumGreyBrush" Color="#666666" />
+    </Window.Resources>
+
+    <Grid>
+        <Image Source="C:\Users\Asus\Desktop\PizzaGame 2.0\Images\Ingredientes\fondo.png" 
+               Stretch="UniformToFill" 
+               HorizontalAlignment="Stretch" 
+               VerticalAlignment="Stretch" />
+
+        <Grid VerticalAlignment="Top" Height="100" Margin="340,0,354,0">
+            <k:KinectUserViewer k:KinectRegion.KinectRegion="{Binding ElementName=kinectRegion}" Height="100" HorizontalAlignment="Center" VerticalAlignment="Center" />
+            <k:KinectSensorChooserUI HorizontalAlignment="Center" VerticalAlignment="Top" Name="sensorChooserUi" />
+            <TextBlock HorizontalAlignment="Right" Margin="0 0 -1 0" VerticalAlignment="Bottom" Foreground="{StaticResource MediumGreyBrush}" FontSize="18">Hecho por luis</TextBlock>
+        </Grid>
+
+        <k:KinectRegion x:Name="kinectRegion" Margin="0,100,0,0">
+            <Grid>
+
+                <Grid x:Name="menuGrid" Visibility="Visible">
+                    <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center" Width="1180" Height="687" RenderTransformOrigin="0.5,0.5">
+                        <StackPanel.RenderTransform>
+                            <TransformGroup>
+                                <ScaleTransform/>
+                                <SkewTransform AngleX="-0.539"/>
+                                <RotateTransform/>
+                                <TranslateTransform X="-3.741"/>
+                            </TransformGroup>
+                        </StackPanel.RenderTransform>
+                        <TextBlock Text="PIZZA KINECT" FontSize="90" FontWeight="Bold" Foreground="Purple" Margin="0,0,0,80" TextAlignment="Center"/>
+                        <k:KinectTileButton Content="JUGAR" Style="{StaticResource PlayKinectButtonStyle}" Click="PlayButtonClick"/>
+                        <k:KinectTileButton Content="OPCIONES" Style="{StaticResource MenuKinectButtonStyle}" Click="OptionsButtonClick"/>
+                        <k:KinectTileButton Content="SALIR" Style="{StaticResource MenuKinectButtonStyle}" Click="ExitButtonClick"/>
+                    </StackPanel>
+                    <TextBlock x:Name="bestScoreTextBlock" Text="MEJOR PUNTUACIÓN: 0" FontSize="50" Foreground="Green" FontWeight="Bold" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="478,103,0,0" Width="806" RenderTransformOrigin="0.614,-1.165"/>
+                </Grid>
+
+                <Grid x:Name="gameGrid" Visibility="Collapsed">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="2*"/>
+                        <ColumnDefinition Width="3*"/>
+                        <ColumnDefinition Width="2*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <Grid Grid.Column="0" Margin="20">
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="180"/>
+                            <RowDefinition Height="*"/>
+                        </Grid.RowDefinitions>
+
+                        <TextBlock x:Name="pointsTextBlock" 
+                                   Grid.Row="0" 
+                                   Text="PUNTOS: 0" 
+                                   FontSize="50" 
+                                   FontWeight="Bold" 
+                                   Foreground="Green" 
+                                   HorizontalAlignment="Left" 
+                                   VerticalAlignment="Top" 
+                                   Margin="0,0,0,10"/>
+
+                        <Border Grid.Row="1" Margin="0,10,0,20" BorderBrush="White" BorderThickness="2">
+                            <Image x:Name="kinectCameraImage" 
+                                   Stretch="UniformToFill" 
+                                   Source="{Binding VideoSource}"/>
+                        </Border>
+
+                        <Border Grid.Row="2" Background="#99000000" CornerRadius="10" Padding="15">
+                            <StackPanel>
+
+                                <TextBlock x:Name="orderTextBlock" TextWrapping="Wrap" FontSize="35" Foreground="White" LineHeight="30" Margin="0,0,0,0">
+                                    <Run Text="PEDIDO:" FontWeight="Bold" FontSize="28"/>
+                                    <LineBreak/>
+                                    <Run x:Name="orderDetailsRun" Text="Selecciona ingredientes..."/>
+                                </TextBlock>
+                            </StackPanel>
+                        </Border>
+                    </Grid>
+
+                    <Grid Grid.Column="1">
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="*"/>
+                        </Grid.RowDefinitions>
+
+                        <TextBlock x:Name="timerTextBlock"
+                                   Grid.Row="0"
+                                   Text="00:00"
+                                   FontSize="80"
+                                   FontWeight="Bold"
+                                   Foreground="Red"
+                                   HorizontalAlignment="Center"
+                                   VerticalAlignment="Top"
+                                   Margin="0,20,0,20"/>
+
+                        <Canvas Grid.Row="1" 
+                                x:Name="pizzaCanvas" 
+                                HorizontalAlignment="Center" 
+                                VerticalAlignment="Top" 
+                                Width="450" 
+                                Height="450">
+                            <Image x:Name="pizzaImage" Source="/Images/Ingredientes/pizza_base.png" Stretch="Uniform" Width="450" Height="450"/>
+                        </Canvas>
+                    </Grid>
+
+                    <k:KinectScrollViewer Grid.Column="2" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled" Margin="10,0,10,0">
+                        <WrapPanel x:Name="wrapPanelIngredientes" Orientation="Vertical" HorizontalAlignment="Center">
+                            <k:KinectCircleButton Tag="pepperoni" Click="Ingredient_Click" Width="450" Height="450" Margin="5">
+                                <Image Source="/Images/Ingredientes/pepperoni.png" IsHitTestVisible="False"/>
+                            </k:KinectCircleButton>
+                            <k:KinectCircleButton Tag="tocino" Click="Ingredient_Click" Width="450" Height="450" Margin="5">
+                                <Image Source="/Images/Ingredientes/tocino.png" IsHitTestVisible="False"/>
+                            </k:KinectCircleButton>
+                            <k:KinectCircleButton Tag="pimiento" Click="Ingredient_Click" Width="450" Height="450" Margin="5">
+                                <Image Source="/Images/Ingredientes/pimiento.png" IsHitTestVisible="False"/>
+                            </k:KinectCircleButton>
+                            <k:KinectCircleButton Tag="salchicha" Click="Ingredient_Click" Width="450" Height="450" Margin="5">
+                                <Image Source="/Images/Ingredientes/salchicha.png" IsHitTestVisible="False"/>
+                            </k:KinectCircleButton>
+                            <k:KinectCircleButton Tag="queso" Click="Ingredient_Click" Width="450" Height="450" Margin="5">
+                                <Image Source="/Images/Ingredientes/queso.png" IsHitTestVisible="False"/>
+                            </k:KinectCircleButton>
+                            <k:KinectCircleButton Tag="champiñones" Click="Ingredient_Click" Width="450" Height="450" Margin="5">
+                                <Image Source="/Images/Ingredientes/champiñones.png" IsHitTestVisible="False"/>
+                            </k:KinectCircleButton>
+                            <k:KinectCircleButton Tag="cebolla" Click="Ingredient_Click" Width="450" Height="450" Margin="5">
+                                <Image Source="/Images/Ingredientes/cebolla.png" IsHitTestVisible="False"/>
+                            </k:KinectCircleButton>
+                        </WrapPanel>
+                    </k:KinectScrollViewer>
+                </Grid>
+
+                <Grid x:Name="endGameGrid" Visibility="Collapsed">
+                    <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+                        <TextBlock Text="FIN DEL JUEGO" FontSize="100" FontWeight="Bold" Foreground="Red" Margin="0,0,0,80" TextAlignment="Center"/>
+                        <TextBlock x:Name="finalScoreTextBlock" Text="PUNTUACIÓN FINAL: 0" FontSize="70" Foreground="Green" Margin="0,0,0,80" TextAlignment="Center"/>
+                        <k:KinectTileButton Content="REINTENTAR" Style="{StaticResource PlayKinectButtonStyle}" Click="ReattemptButtonClick"/>
+                        <k:KinectTileButton Content="MENÚ" Style="{StaticResource MenuKinectButtonStyle}" Click="MenuButtonClick"/>
+                    </StackPanel>
+                </Grid>
+            </Grid>
+        </k:KinectRegion>
+    </Grid>
+</Window>
